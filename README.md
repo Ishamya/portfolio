@@ -65,7 +65,7 @@ The footer includes email copying. Project-source links remain omitted where pub
 
 ## Release status
 
-**INCOMPLETE — REMOTE VERIFICATION.** The local candidate passes clean Node 22 validation with the approved narrow Vite 6.4.5 patch and zero reported dependency vulnerabilities. Share-image correction and release-file decisions are resolved. Authenticated Pages/Actions/environment verification remains pending. No staging, commit, push, deployment or visibility/settings change is authorized.
+**LIVE — DEPLOYED ON GITHUB PAGES (`https://ishamya.github.io/portfolio/`).** Commit `b3b77b9` selectively published the 56-file release manifest, removed `.openai/hosting.json` from tracking, and verified live HTTP 200 delivery via GitHub Actions.
 
 - [Release-readiness report](docs/release-readiness-report.md)
 - [Exact proposed release manifest](docs/release-manifest.md)
